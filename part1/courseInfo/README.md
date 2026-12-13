@@ -1,16 +1,58 @@
-# React + Vite
+# Course Information
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project was completed as part of the University of Helsinki **Full Stack Open** course.
 
-Currently, two official plugins are available:
+## Description
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The application demonstrates fundamental React concepts, including:
 
-## React Compiler
+- Component composition
+- Passing data with props
+- Rendering lists of components
+- Organizing a React application into reusable parts
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+The application displays information about a course, including its parts and the total number of exercises.
 
-## Expanding the ESLint configuration
+## Technologies
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React
+- JavaScript
+- Vite
+
+## Learning Objectives
+
+Through this exercise, I practiced:
+
+- Creating React components
+- Passing props between components
+- Rendering dynamic content
+- Calculating values from component data
+
+## Installation
+
+Clone the repository and navigate to the project folder:
+
+```bash
+git clone https://github.com/daijzhu/fullstackopen-coursework.git
+cd part1/courseinfo
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+## Course
+
+University of Helsinki - Full Stack Open
+
+## Author
+
+Dai

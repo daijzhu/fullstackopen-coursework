@@ -1,16 +1,63 @@
-# React + Vite
+# Full Stack Open - Part 1: Unicafe
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Overview
 
-Currently, two official plugins are available:
+This project was completed as part of the University of Helsinki Full Stack Open course.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The application collects user feedback and displays statistics including total feedback, average score, and percentage of positive feedback.
 
-## React Compiler
+## Course Information
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Course: Full Stack Open
+- Institution: University of Helsinki
+- Part: 1
+- Exercise(s): 1.6 - 1.11
 
-## Expanding the ESLint configuration
+## Learning Objectives
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+This project demonstrates:
+
+- React components
+- Props
+- State management with useState
+- Conditional rendering
+- Event handling
+
+## Technologies Used
+
+- React
+- JavaScript
+- Vite
+
+## Features
+
+- Record good, neutral, and bad feedback
+- Display feedback statistics
+- Calculate average score
+- Calculate positive feedback percentage
+
+## Installation
+
+```bash
+git clone https://github.com/daijzhu/fullstackopen-coursework.git
+cd part1/unicafe
+npm install
+npm run dev
+```
+
+## Project Structure
+
+```text
+src/
+├── App.jsx
+├── main.jsx
+└── components/
+```
+
+## Notes
+
+This implementation was created to satisfy the exercise requirements. Future improvements could include persistent storage and improved styling.
+
+## Author
+
+Dai
