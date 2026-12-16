@@ -1,48 +1,8 @@
-
-const Header = (props) => <h1>{props.course}</h1>
-
-const Content = ({parts}) => {
-
-  return (
-  (parts === undefined || parts.length === 0) ?
-    <>No courses published.</> :
-    parts.map( part => <Part key={part.id} part={part} /> )
-   )
- }
-
-const Part = (props) => (
-  <p>
-    {props.part.name} {props.part.exercises}
-  </p>
-)
-
-const Total = ({parts}) => {
-  const totalParts = parts.reduce(((sum, part) => sum += 1), 0);
-  return (
-    <strong>total of {totalParts} exercises</strong>
-  )
-}
-
-const Course = ({course}) => {
-  return (
-    <>
-      <h2>{course.name}</h2>
-
-      {!course.parts?.length ? (
-        (<p>No courses published</p>)
-      ) : (
-        <>
-          <Content parts={course.parts} />
-          <Total parts={course.parts} />
-        </>
-      )
-     }
-    </>
-  )
-}
+import Course from "./components/Course.jsx"
 
 const App = () => {
-  const course = {
+  const courses = [
+   {
     id: 1,
     name: 'Half Stack application development',
     parts: [
@@ -77,9 +37,30 @@ const App = () => {
         id: 6,
       },
     ]
-  }
+   },
+   {
+      name: 'Node.js',
+      id: 2,
+      parts: [
+        {
+          name: 'Routing',
+          exercises: 3,
+          id: 1
+        },
+        {
+          name: 'Middlewares',
+          exercises: 7,
+          id: 2
+        }
+      ]
+    }
+   ]
 
-  return <Course course={course} />
+  return (
+    <>
+      {courses.map(course => <Course key={course.id} course={course} />)}
+    </>
+  )
 }
 
 export default App
